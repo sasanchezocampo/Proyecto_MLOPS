@@ -1,0 +1,5 @@
+pandas
+scikit-learn
+mlflow
+azure-ai-ml       <- (El SDK moderno v2)
+azure-identity    <- (La llave de seguridad moderna)
